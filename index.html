@@ -1,50 +1,287 @@
+HTML
+
 <!doctype html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#071d49">
-  <meta name="description" content="Babysitter Trajano: cuidado infantil com carinho, segurança e confiança. Atendimento diurno e noturno em residências e na praia.">
-  <title>Babysitter Trajano | Cuidado com carinho e confiança</title>
-  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="description" content="Babysitter Trajano: cuidado infantil com carinho, segurança e confiança.">
+  <title>Babysitter Trajano | Agendamento</title>
+
   <style>
-    :root { --navy:#071d49; --gold:#d6a32a; --cream:#fffaf0; --ink:#14284c; }
-    * { box-sizing:border-box; }
-    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--ink); background:var(--cream); }
-    header { background:var(--navy); color:white; padding:16px 20px; text-align:center; border-bottom:4px solid var(--gold); }
-    header strong { font-size:clamp(1.35rem,4vw,2rem); letter-spacing:.2px; }
-    main { max-width:980px; margin:0 auto; padding:22px 16px 40px; }
-    .poster { display:block; width:100%; height:auto; border-radius:16px; box-shadow:0 8px 26px #071d4926; }
-    .intro { text-align:center; padding:28px 8px 12px; }
-    h1 { color:var(--navy); font-size:clamp(1.7rem,5vw,2.5rem); margin:0 0 10px; }
-    .intro p { font-size:1.08rem; line-height:1.6; max-width:700px; margin:0 auto; }
-    .details { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin:24px 0; }
-    .detail { background:white; border:1px solid #ead9ad; border-radius:14px; padding:18px; text-align:center; }
-    .detail h2 { color:var(--navy); font-size:1.1rem; margin:0 0 8px; }
-    .detail p { margin:0; line-height:1.5; }
-    .cta { text-align:center; margin:28px 0 12px; }
-    .cta a { display:inline-block; background:#138b4b; color:white; font-weight:bold; text-decoration:none; padding:16px 24px; border-radius:999px; box-shadow:0 4px 12px #0002; }
-    .cta a:focus, .cta a:hover { background:#0c713c; }
-    footer { text-align:center; color:#53617a; font-size:.9rem; padding:18px; }
+    :root {
+      --navy: #071d49;
+      --gold: #d6a32a;
+      --cream: #fffaf0;
+      --ink: #14284c;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+    }
+
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 18px;
+      text-align: center;
+      border-bottom: 4px solid var(--gold);
+      font-size: 1.7rem;
+      font-weight: bold;
+    }
+
+    main {
+      max-width: 700px;
+      margin: auto;
+      padding: 20px 16px 40px;
+    }
+
+    .poster {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 16px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      color: var(--navy);
+      text-align: center;
+      font-size: 1.8rem;
+    }
+
+    .intro {
+      text-align: center;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    .formulario {
+      background: white;
+      padding: 22px;
+      border: 1px solid #ead9ad;
+      border-radius: 16px;
+      box-shadow: 0 5px 20px #071d4912;
+    }
+
+    .formulario h2 {
+      color: var(--navy);
+      text-align: center;
+      margin-top: 0;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin: 17px 0 7px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #c9cbd1;
+      border-radius: 9px;
+      font-size: 16px;
+      background: white;
+      color: var(--ink);
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid var(--gold);
+      border-color: var(--gold);
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      margin-top: 25px;
+      padding: 16px;
+      border: 0;
+      border-radius: 30px;
+      background: #138b4b;
+      color: white;
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0c713c;
+    }
+
+    .aviso {
+      text-align: center;
+      font-size: .9rem;
+      color: #53617a;
+      line-height: 1.5;
+      margin-top: 18px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #53617a;
+      font-size: .9rem;
+    }
   </style>
 </head>
+
 <body>
-  <header><strong>Babysitter Trajano</strong></header>
-  <main>
-    <img class="poster" src="assets/arte-babysitter-trajano.png" alt="Arte Babysitter Trajano com um menino e uma menina na praia">
-    <section class="intro">
-      <h1>Cuidado com carinho, segurança e confiança</h1>
-      <p>Um atendimento acolhedor para as crianças e mais tranquilidade para mamães e papais. Nossa equipe atende em residências e na praia, com opções diurnas e noturnas.</p>
-    </section>
-    <section class="details" aria-label="Informações do atendimento">
-      <article class="detail"><h2>Quando</h2><p>Atendimento diurno e noturno.</p></article>
-      <article class="detail"><h2>Onde</h2><p>Em residências e na praia, no litoral e na região de São Paulo.</p></article>
-      <article class="detail"><h2>Orçamento</h2><p>Fale conosco pelo WhatsApp e solicite um orçamento. Os valores são informados no atendimento.</p></article>
-    </section>
-    <div class="cta">
-      <a href="https://wa.me/5511954054546?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20da%20Babysitter%20Trajano." target="_blank" rel="noopener">Solicitar orçamento pelo WhatsApp</a>
-    </div>
-  </main>
-  <footer>Babysitter Trajano · Mais que cuidar, é acolher com amor, carinho e confiança!</footer>
+
+<header>Babysitter Trajano</header>
+
+<main>
+
+  <img
+    class="poster"
+    src="assets/arte-babysitter-trajano.png"
+    alt="Babysitter Trajano"
+  >
+
+  <section class="intro">
+    <h1>Cuidado com carinho, segurança e confiança</h1>
+    <p>
+      Nossa equipe atende em residências e na praia,
+      com opções diurnas e noturnas.
+      Mais tranquilidade para mamães e papais!
+    </p>
+  </section>
+
+  <section class="formulario">
+
+    <h2>Solicite seu atendimento</h2>
+
+    <form id="agendamento">
+
+      <label for="nome">Nome do responsável</label>
+      <input
+        id="nome"
+        type="text"
+        placeholder="Seu nome"
+        required
+      >
+
+      <label for="data">Data do atendimento</label>
+      <input
+        id="data"
+        type="date"
+        required
+      >
+
+      <label for="horario">Horário de início</label>
+      <input
+        id="horario"
+        type="time"
+        required
+      >
+
+      <label for="periodo">Período do atendimento</label>
+      <select id="periodo" required>
+        <option value="">Selecione</option>
+        <option value="Diurno">Diurno</option>
+        <option value="Noturno">Noturno</option>
+      </select>
+
+      <label for="duracao">Duração desejada</label>
+      <select id="duracao" required>
+        <option value="">Selecione</option>
+        <option value="4 horas">4 horas</option>
+        <option value="6 horas">6 horas</option>
+        <option value="8 horas">8 horas</option>
+      </select>
+
+      <label for="local">Onde será o atendimento?</label>
+      <select id="local" required>
+        <option value="">Selecione</option>
+        <option value="Residência">Residência</option>
+        <option value="Praia">Praia</option>
+      </select>
+
+      <label for="endereco">Endereço ou local de referência</label>
+      <input
+        id="endereco"
+        type="text"
+        placeholder="Informe o local do atendimento"
+        required
+      >
+
+      <label for="observacoes">Observações (opcional)</label>
+      <textarea
+        id="observacoes"
+        rows="3"
+        placeholder="Alguma informação adicional?"
+      ></textarea>
+
+      <button type="submit">
+        Solicitar orçamento pelo WhatsApp
+      </button>
+
+    </form>
+
+    <p class="aviso">
+      O envio é uma solicitação de atendimento.
+      A disponibilidade e os valores serão confirmados
+      diretamente pelo WhatsApp.
+    </p>
+
+  </section>
+
+</main>
+
+<footer>
+  Babysitter Trajano · Mais que cuidar, é acolher com amor!
+</footer>
+
+<script>
+  const campoData = document.getElementById("data");
+
+  const hoje = new Date();
+  const ano = hoje.getFullYear();
+  const mes = String(hoje.getMonth() + 1).padStart(2, "0");
+  const dia = String(hoje.getDate()).padStart(2, "0");
+
+  campoData.min = `${ano}-${mes}-${dia}`;
+
+  document.getElementById("agendamento").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const nome = document.getElementById("nome").value;
+    const data = document.getElementById("data").value;
+    const horario = document.getElementById("horario").value;
+    const periodo = document.getElementById("periodo").value;
+    const duracao = document.getElementById("duracao").value;
+    const local = document.getElementById("local").value;
+    const endereco = document.getElementById("endereco").value;
+    const observacoes = document.getElementById("observacoes").value;
+
+    const dataFormatada = data.split("-").reverse().join("/");
+
+    const mensagem =
+      `Olá! Gostaria de solicitar um orçamento da Babysitter Trajano.\n\n` +
+      `Nome: ${nome}\n` +
+      `Data: ${dataFormatada}\n` +
+      `Horário: ${horario}\n` +
+      `Período: ${periodo}\n` +
+      `Duração: ${duracao}\n` +
+      `Local: ${local}\n` +
+      `Endereço: ${endereco}\n` +
+      `Observações: ${observacoes || "Nenhuma"}\n\n` +
+      `Aguardo confirmação de disponibilidade e orçamento.`;
+
+    const telefone = "5511954054546";
+
+    const url = "https://wa.me/" + telefone +
+      "?text=" + encodeURIComponent(mensagem);
+
+    window.open(url, "_blank");
+  });
+</script>
+
 </body>
 </html>
