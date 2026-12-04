@@ -287,7 +287,7 @@ HTML
     const url = "https://wa.me/" + telefone +
       "?text=" + encodeURIComponent(mensagem);
 
-    window.open(url, "_blank");
+    window.location.href = url;
   });
 </script>
 
