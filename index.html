@@ -258,15 +258,15 @@ HTML
   document.getElementById("agendamento").addEventListener("submit", function(event) {
     event.preventDefault();
 
-    const nome = document.getElementById("nome").value;
-    const data = document.getElementById("data").value;
-    const horario = document.getElementById("horario").value;
-    const periodo = document.getElementById("periodo").value;
-    const duracao = document.getElementById("duracao").value;
-    `Quantidade de crianças: ${criancas}\n` +
-    const local = document.getElementById("local").value;
-    const endereco = document.getElementById("endereco").value;
-    const observacoes = document.getElementById("observacoes").value;
+  const nome = document.getElementById("nome").value;
+const data = document.getElementById("data").value;
+const horario = document.getElementById("horario").value;
+const periodo = document.getElementById("periodo").value;
+const duracao = document.getElementById("duracao").value;
+const criancas = document.getElementById("criancas").value;
+const local = document.getElementById("local").value;
+const endereco = document.getElementById("endereco").value;
+const observacoes = document.getElementById("observacoes").value;
 
     const dataFormatada = data.split("-").reverse().join("/");
 
@@ -278,6 +278,7 @@ HTML
       `Horário: ${horario}\n` +
       `Período: ${periodo}\n` +
       `Duração: ${duracao}\n` +
+      `Quantidade de crianças: ${criancas}\n` +
       `Local: ${local}\n` +
       `Endereço: ${endereco}\n` +
       `Observações: ${observacoes || "Nenhuma"}\n\n` +
