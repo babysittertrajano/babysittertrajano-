@@ -195,7 +195,14 @@ HTML
         <option value="6 horas">6 horas</option>
         <option value="8 horas">8 horas</option>
       </select>
-
+<label for="criancas">Quantidade de crianças</label>
+<select id="criancas" required>
+  <option value="">Selecione</option>
+  <option value="1 criança">1 criança</option>
+  <option value="2 crianças">2 crianças</option>
+  <option value="3 crianças">3 crianças</option>
+  <option value="4 crianças ou mais">4 crianças ou mais</option>
+</select>
       <label for="local">Onde será o atendimento?</label>
       <select id="local" required>
         <option value="">Selecione</option>
@@ -256,6 +263,7 @@ HTML
     const horario = document.getElementById("horario").value;
     const periodo = document.getElementById("periodo").value;
     const duracao = document.getElementById("duracao").value;
+    `Quantidade de crianças: ${criancas}\n` +
     const local = document.getElementById("local").value;
     const endereco = document.getElementById("endereco").value;
     const observacoes = document.getElementById("observacoes").value;
